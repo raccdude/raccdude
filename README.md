@@ -2,9 +2,9 @@
 
 # Hi, I'm Angelo Buedo
 
-**BSCS student · iOS developer · building apps that make growth visible**
+**Aspiring software engineer · BSCS student · building software that solves real problems**
 
-*I design in Figma, build in SwiftUI, and back it with a real server.*
+*From design to deployment: mobile, web and the databases behind them.*
 
 [![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)](#tech-i-use)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-0B0D12?style=flat-square&logo=apple&logoColor=white)](#tech-i-use)
